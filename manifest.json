@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-12-12 00:18:45",
+  "version": "CC_FullBody_v1.6.1_PlanD_Frozen",
+  "backbone_model": "deepseek-flash",
+  "primary_judge": "Hydrogen (AGY flash blind deduped)",
+  "split_policy": {
+    "dev_calibration": [
+      0
+    ],
+    "unseen_test": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "file_sha256": {
+    "services/memory_event_search.py": "52ccf0e5674536a5",
+    "services/event_memory.py": "cd19c73684de85ca",
+    "services/history_walk.py": "2ebe38c3fd1e6cb4",
+    "services/source_material.py": "22cbe33c95e56746",
+    "_bench_locomo/run_locomo.py": "335fcc73b96a3603",
+    "_bench_locomo/verify_full_cc_v161.py": "896e4ce000445500",
+    "_bench_locomo/run_locomo10_full.py": "3e54f3fbf2cc71b7"
+  },
+  "prompt_sha256": "f8c481b9377cfe2c",
+  "tool_schema_sha256": "0b0e9e220ae964c0"
+}

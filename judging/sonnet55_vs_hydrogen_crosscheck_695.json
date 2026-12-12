@@ -1,0 +1,30 @@
+{
+  "description": "conv-0 inter-judge agreement between Claude Sonnet 5.5 and Gemini Hydrogen across 695 identical answers",
+  "systems": {
+    "raw72k": {
+      "agree": 195,
+      "total": 199,
+      "pct": 97.99
+    },
+    "pilot_old": {
+      "agree": 197,
+      "total": 199,
+      "pct": 98.99
+    },
+    "v3": {
+      "agree": 198,
+      "total": 199,
+      "pct": 99.5
+    },
+    "qwen_v3": {
+      "agree": 94,
+      "total": 98,
+      "pct": 95.92
+    }
+  },
+  "overall": {
+    "agree": 684,
+    "total": 695,
+    "pct": 98.42
+  }
+}
