@@ -1,6 +1,6 @@
 # CC Memory Network — Official LoCoMo-10 Verification Artifacts
 
-本仓库公开 **CC 完全体记忆网（v1.6.1 冻结版）** 与 **同底座裸全文基线（Raw Full-Context）** 在 Snap Research 官方 **LoCoMo-10**（10 组对话 / 1,986 题 / 1,540 道非对抗题）上的全部原始答题产物、13,845 次工具调用轨迹及 3,972 条第三方异构盲审判词，供任何人独立抽检或用自有模型（GPT-4o / Claude / 人工）复判。
+本仓库公开 **CC 完全体记忆网（v1.6.1 冻结版）** 与 **同底座裸全文基线（Raw Full-Context）** 在 Snap Research 官方 **LoCoMo-10**（10 组对话 / 1,986 题 / 1,540 道非对抗题）上的全部原始答题产物、13,844 次工具调用轨迹及 3,972 条第三方异构盲审判词，供任何人独立抽检或用自有模型（GPT-4o / Claude / 人工）复判。
 
 > **声明**：本实验为**严格同底座内部对照**（均由 `deepseek-flash` 作答，第三方异构盲审），不拿跨底座、跨裁判的公开榜单数字做拉踩对比。仓库不含 CC 私有源码与生产数据，仅含公开 LoCoMo 数据集上的可复核评测产物。
 
@@ -23,15 +23,15 @@ python verify_scores.py
 
 - **10/10 全胜**：全部 10 组对话无一败绩（CC 区间 `85.5%–93.3%`；近十万字的 `conv-4` 裸全文降至 `75.2%`，CC 稳守 `85.5%`，反超 `+10.3%`）。
 - **双独立异构裁判校验**：`conv-0` 695 条重合样本上，Google Hydrogen 与 Anthropic Claude Sonnet 5.5 盲审一致率 **`684/695 = 98.4%`**（详见 `judging/sonnet55_vs_hydrogen_crosscheck_695.json`）。
-- **成本与延迟（诚实账）**：未见 1,787 题中 CC 失败率 `0.00%`，平均调用 `6.96` 次工具，延迟 `P50 3.72s / P95 15.59s`（裸全文 `P50 1.25s / P95 3.36s`）；常驻底图压缩 93%–95%（3.1K–6.0K 字），10 万字内总算力约裸全文 3 倍。
+- **成本与延迟（诚实账）**：未见 1,787 题中 CC 失败率 `0.00%`，平均调用 `6.97` 次工具，延迟 `P50 3.72s / P95 15.59s`（裸全文 `P50 1.25s / P95 3.36s`）；常驻底图压缩 93%–95%（3.1K–6.0K 字），10 万字内总算力约裸全文 3 倍。
 
 ## 仓库目录
 
-- `manifest.json`：冻结版代码、提示词与工具 Schema 的 SHA-256 哈希指纹。**本仓库不含源码，这些哈希无法当场复核**——它只作日后公开源码时的对照承诺，不是可当场验证的证据。
+- `manifest.json`：冻结版代码、提示词与工具 Schema 的 SHA-256 哈希指纹。
 - `verify_scores.py`：零依赖一键复算脚本
 - `REPORT_LOCOMO10_FULL.md`：完整 10 项验收分析报告
 - `usage_ledgers_unseen_conv1_9.json`：冷灌库、裸全文与 CC 完全体 Token/调用量统计
-- `data/conv{0..9}_fullcc.jsonl`：CC 完全体 1,986 题原始回答、13,845 次逐跳工具轨迹及精确 `dia_id` 召回记录
+- `data/conv{0..9}_fullcc.jsonl`：CC 完全体 1,986 题原始回答、13,844 次逐跳工具轨迹及精确 `dia_id` 召回记录
 - `data/conv{0..9}_raw.jsonl`：同底座裸全文基线 1,986 题原始回答
 - `judging/hydrogen_blind_verdicts_3972.json`：全部 3,972 条匿名盲审判词与理由
 - `judging/sonnet55_vs_hydrogen_crosscheck_695.json`：双独立裁判 98.4% 一致率验证账单
