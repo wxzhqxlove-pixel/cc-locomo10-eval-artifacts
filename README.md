@@ -27,7 +27,7 @@ python verify_scores.py
 
 ## 仓库目录
 
-- `manifest.json`：冻结版代码、提示词与工具 Schema 的 SHA-256 哈希指纹
+- `manifest.json`：冻结版代码、提示词与工具 Schema 的 SHA-256 哈希指纹。**本仓库不含源码，这些哈希无法当场复核**——它只作日后公开源码时的对照承诺，不是可当场验证的证据。
 - `verify_scores.py`：零依赖一键复算脚本
 - `REPORT_LOCOMO10_FULL.md`：完整 10 项验收分析报告
 - `usage_ledgers_unseen_conv1_9.json`：冷灌库、裸全文与 CC 完全体 Token/调用量统计
